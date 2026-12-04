@@ -1,14 +1,14 @@
 {
     "frame1": {
-        "m3u8_url": "https://pun02.myturn1.top:8088/live/webcricn04/playlist.m3u8?id=114607&pk=e613acbe512e6c3a1a5f1e6cf0c4f8af09289bab13ba0c00f7f18df56b35274557a4dd95ef4e9332e0bdf048f1924ddcb1b0453cc390b7801fec257ca128c3a5",
+        "m3u8_url": "https://pun01.myturn1.top:8088/live/webcricn04/playlist.m3u8?id=114607&pk=2456df7c4786dd0af04d65b148a3bc98fdc837e27b08e283a34c34ab18f9ecd717dad8b140a4215885f3ec520e2278d39f904aa28391ac7fd01139fde944b9f2",
         "referer": "https://webcric.im/frame1.htm",
         "user_agent": "Mozilla/5.0 (Linux; Android 13; SM-S918B) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.75 Mobile Safari/537.36",
-        "updated_at": "2026-12-03 14:40:19"
+        "updated_at": "2026-12-04 08:54:02"
     },
     "frame2": {
-        "m3u8_url": "https://pun01.myturn1.top:8088/live/webcricn02/playlist.m3u8?id=115656&pk=e613acbe512e6c3a1a5f1e6cf0c4f8af09289bab13ba0c00f7f18df56b35274557a4dd95ef4e9332e0bdf048f1924ddcb1b0453cc390b7801fec257ca128c3a5",
+        "m3u8_url": "https://mun03.myturn1.top:8088/live/webcricn02/playlist.m3u8?id=115656&pk=2456df7c4786dd0af04d65b148a3bc98fdc837e27b08e283a34c34ab18f9ecd717dad8b140a4215885f3ec520e2278d39f904aa28391ac7fd01139fde944b9f2",
         "referer": "https://webcric.im/frame2.htm",
         "user_agent": "Mozilla/5.0 (Linux; Android 13; SM-S918B) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.75 Mobile Safari/537.36",
-        "updated_at": "2026-12-03 14:40:23"
+        "updated_at": "2026-12-04 08:54:07"
     }
 }
